@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "439742051077",
+    "project_id": "gentle-cable-449304-u5",
+    "storage_bucket": "gentle-cable-449304-u5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439742051077:android:7c8b7d5e8f2a3b4c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "439742051077-keq70cpo5ssnub3s6rneif556j0c2apd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_application_1",
+            "certificate_hash": "c483f7116a259bf51a17f5c6fc92fc767f3d000d"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvOiKlmXwK8dUGfKNvKJHd4JlMnPcQrSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
